@@ -1,0 +1,276 @@
+@import "tailwindcss";
+
+@theme {
+  /* ========================================================================
+   * Brand & Primitive Palette (Cirvo Figma: Global (Primitives))
+   * ======================================================================== */
+  --color-primary-25: #f9f9fb;
+  --color-primary-50: #f0eff5;
+  --color-primary-100: #d7d5ec;
+  --color-primary-200: #afaae4;
+  --color-primary-300: #786dde;
+  --color-primary-400: #4b3bde;
+  --color-primary-500: #4f3fe3;
+  --color-primary-600: #311fd7;
+  --color-primary-700: #291ab1;
+  --color-primary-800: #20148b;
+  --color-primary-900: #170f65;
+  --color-primary-950: #110b4c;
+  --color-primary-1000: #0c0733;
+
+  --color-secondary-25: #f9fafb;
+  --color-secondary-50: #eff4f5;
+  --color-secondary-100: #d4e8ed;
+  --color-secondary-200: #a7d9e7;
+  --color-secondary-300: #67c9e4;
+  --color-secondary-400: #33bfe6;
+  --color-secondary-500: #0e7490;
+  --color-secondary-600: #0c637a;
+  --color-secondary-700: #0a5165;
+  --color-secondary-800: #08404f;
+  --color-secondary-900: #062e3a;
+  --color-secondary-950: #04232b;
+  --color-secondary-1000: #03171d;
+
+  --color-info-25: #f9fafb;
+  --color-info-50: #f0f1f5;
+  --color-info-100: #d6dcea;
+  --color-info-200: #adbbe1;
+  --color-info-300: #748ed8;
+  --color-info-400: #456ad4;
+  --color-info-500: #2952c6;
+  --color-info-600: #2346a8;
+  --color-info-700: #1d398b;
+  --color-info-800: #172d6d;
+  --color-info-900: #10214f;
+  --color-info-950: #0c193b;
+  --color-info-1000: #081028;
+
+  --color-gray-25: #fafafa;
+  --color-gray-50: #f2f2f3;
+  --color-gray-100: #dfe0e2;
+  --color-gray-200: #c3c6ca;
+  --color-gray-300: #9fa3ad;
+  --color-gray-400: #838996;
+  --color-gray-500: #6b7280;
+  --color-gray-600: #5b616d;
+  --color-gray-700: #4b505a;
+  --color-gray-800: #3b3f46;
+  --color-gray-900: #2b2e33;
+  --color-gray-950: #202226;
+  --color-gray-1000: #15171a;
+
+  --color-success-25: #f9fbfa;
+  --color-success-50: #eff5f3;
+  --color-success-100: #d4ece4;
+  --color-success-200: #a8e6cf;
+  --color-success-300: #6ae1b6;
+  --color-success-400: #37e2a4;
+  --color-success-500: #0f7b54;
+  --color-success-600: #0d6947;
+  --color-success-700: #0b563b;
+  --color-success-800: #08442e;
+  --color-success-900: #063122;
+  --color-success-950: #052519;
+  --color-success-1000: #031911;
+
+  --color-warning-25: #fbfaf9;
+  --color-warning-50: #f6f2ef;
+  --color-warning-100: #eedfd3;
+  --color-warning-200: #eac2a3;
+  --color-warning-300: #ea9d61;
+  --color-warning-400: #ef7f2a;
+  --color-warning-500: #b45309;
+  --color-warning-600: #994708;
+  --color-warning-700: #7e3a06;
+  --color-warning-800: #632e05;
+  --color-warning-900: #482104;
+  --color-warning-950: #361903;
+  --color-warning-1000: #241102;
+
+  --color-error-25: #fbf9f9;
+  --color-error-50: #f5f0f0;
+  --color-error-100: #ead7d7;
+  --color-error-200: #e0aeae;
+  --color-error-300: #d67575;
+  --color-error-400: #d24646;
+  --color-error-500: #c42b2b;
+  --color-error-600: #a72525;
+  --color-error-700: #891e1e;
+  --color-error-800: #6c1818;
+  --color-error-900: #4e1111;
+  --color-error-950: #3b0d0d;
+  --color-error-1000: #270909;
+
+  /* Brand logo & accent primitives */
+  --color-brand-blue: #2f8bff;
+  --color-brand-purple: #7e68ff;
+  --color-brand-cyan: #1aa5d3;
+  --color-accent-pink: #e86fd0;
+  --color-accent-yellow: #f2a93b;
+
+  /* ========================================================================
+   * Semantic Brand & Action Colors (Cirvo Figma: Semantic (Themes))
+   * ======================================================================== */
+  --color-brand-primary: #4f3fe3;
+  --color-brand-primary-hover: #291ab1;
+  --color-brand-primary-pressed: #20148b;
+  --color-brand-primary-disabled: #9fa3ad;
+  --color-brand-primary-50: #b8b5eb;
+  --color-brand-primary-20: #72727d;
+
+  --color-brand-secondary: #0e7490;
+  --color-brand-secondary-hover: #0a5165;
+  --color-brand-secondary-pressed: #08404f;
+  --color-brand-secondary-disabled: #9fa3ad;
+  --color-brand-secondary-50: #a7c8d3;
+
+  --color-action-ghost: #c3c6ca;
+  --color-action-ghost-hover: #dfe0e2;
+  --color-action-ghost-pressed: #9fa3ad;
+
+  /* Semantic Status Colors */
+  --color-status-success: #0f7b54;
+  --color-status-success-hover: #0b563b;
+  --color-status-success-pressed: #08442e;
+  --color-status-success-subtle: #eff5f3;
+
+  --color-status-error: #a72525;
+  --color-status-error-hover: #891e1e;
+  --color-status-error-pressed: #6c1818;
+  --color-status-error-subtle: #f5f0f0;
+
+  --color-status-warning: #994708;
+  --color-status-warning-hover: #7e3a06;
+  --color-status-warning-pressed: #632e05;
+  --color-status-warning-subtle: #f6f2ef;
+
+  --color-status-info: #2346a8;
+  --color-status-info-hover: #1d398b;
+  --color-status-info-pressed: #172d6d;
+  --color-status-info-subtle: #f0f1f5;
+
+  --color-status-primary-soft: #a9a5d8;
+  --color-status-secondary-soft: #e7f2f8;
+  --color-status-disabled-soft: #f1f2f7;
+
+  /* ========================================================================
+   * Backgrounds & Surfaces
+   * ======================================================================== */
+  --color-bg-default: #f2f2f3;
+  --color-bg-subtle: #f2f2f3;
+  --color-bg-primary: #f0eff5;
+  --color-bg-secondary: #eff4f5;
+
+  --color-surface-default: #ffffff;
+  --color-surface-primary: #d7d5ec;
+  --color-surface-secondary: #a7d9e7;
+  --color-surface-inverse: #2b2e33;
+  --color-surface-elevated: #f2f2f3;
+  --color-surface-sunken: #c3c6ca;
+  --color-surface-card: #0e1530;
+  --color-surface-card-linear: #1b1f4a;
+  --color-surface-circle: rgba(34, 211, 238, 0);
+
+  /* ========================================================================
+   * Borders
+   * ======================================================================== */
+  --color-border-default: #9fa3ad;
+  --color-border-strong: #838996;
+  --color-border-subtle: #c3c6ca;
+  --color-border-focused: #4f3fe3;
+  --color-border-disabled: #c3c6ca;
+
+  /* ========================================================================
+   * Text & Icon Colors
+   * ======================================================================== */
+  --color-text-primary: #4f3fe3;
+  --color-text-secondary: #0e7490;
+  --color-text-black: #202226;
+  --color-text-disabled: #838996;
+  --color-text-inverse: #f2f2f3;
+  --color-text-link: #311fd7;
+  --color-text-link-hover: #291ab1;
+  --color-text-on-success: #0f7b54;
+  --color-text-on-warning: #b45309;
+  --color-text-on-error: #c42b2b;
+  --color-text-on-info: #2952c6;
+
+  --color-icon-primary: #4f3fe3;
+  --color-icon-secondary: #0e7490;
+  --color-icon-disabled: #9fa3ad;
+  --color-icon-inverse: #f2f2f3;
+
+  /* ========================================================================
+   * Typography (Font Families & Text Scale)
+   * ======================================================================== */
+  --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --text-caption-2: 0.5625rem;
+  --text-caption-2--line-height: 0.625rem;
+  --text-caption-1: 0.625rem;
+  --text-caption-1--line-height: 0.75rem;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5rem;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.75rem;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.5rem;
+  --text-2xl: 1.5rem;
+  --text-2xl--line-height: 1.875rem;
+  --text-3xl: 2rem;
+  --text-3xl--line-height: 2.375rem;
+  --text-4xl: 2.5rem;
+  --text-4xl--line-height: 3rem;
+  --text-5xl: 3rem;
+  --text-5xl--line-height: 3.625rem;
+  --text-6xl: 3.5rem;
+  --text-6xl--line-height: 4.25rem;
+  --text-7xl: 4rem;
+  --text-7xl--line-height: 4.75rem;
+  --text-8xl: 4.5rem;
+  --text-8xl--line-height: 5.5rem;
+
+  /* ========================================================================
+   * Border Radii (Primitives & Semantic Shape Tokens)
+   * ======================================================================== */
+  --radius-none: 0px;
+  --radius-2xs: 2px;
+  --radius-xs: 4px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+  --radius-full: 9999px;
+
+  /* ========================================================================
+   * Elevations / Shadows (Figma Effect Styles)
+   * ======================================================================== */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 8px -1px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 16px -2px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 16px 24px -4px rgba(0, 0, 0, 0.12);
+  --shadow-2xl: 0 24px 48px -8px rgba(0, 0, 0, 0.16);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-text-black);
+    background-color: var(--color-bg-default);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+  }
+}
