@@ -25,7 +25,7 @@ interface FormErrors {
 }
 
 const DEMO_ROLE_OPTIONS: Array<{
-  role: UserRole;
+  role: Exclude<UserRole, 'guest'>;
   label: string;
   sublabel: string;
   icon: typeof ShieldCheck;
